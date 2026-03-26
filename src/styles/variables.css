@@ -1,0 +1,146 @@
+/* Design System - CSS Variables */
+
+:root {
+  /* Colors - Primary Palette (Grey tones for secondary buttons/accents) */
+  --color-primary: #808080;
+  --color-primary-dark: #666666;
+  --color-primary-light: #999999;
+  
+  /* Colors - Secondary Palette (Red tones for primary actions) */
+  --color-secondary: #EF233C;
+  --color-secondary-dark: #D80032;
+  --color-secondary-light: #ff4757;
+  
+  /* Colors - Neutral Palette (Dark background with light accents) */
+  --color-bg-primary: #2a2a2a;
+  --color-bg-secondary: #353535;
+  --color-bg-tertiary: #404040;
+  --color-surface: rgba(255, 255, 255, 0.08);
+  --color-surface-hover: rgba(255, 255, 255, 0.12);
+  --color-input-bg: rgba(255, 255, 255, 0.08);
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #c5bdd1;
+  --color-text-disabled: #8a8a8a;
+  
+  /* Colors - Status */
+  --color-success: #06ffa5;
+  --color-success-light: #34d058;
+  --color-error: #EF233C;
+  --color-error-light: #ff4757;
+  --color-warning: #ffd60a;
+  --color-info: #808080;
+  
+  /* Colors - Players */
+  --color-player-1: #EF233C;
+  --color-player-2: #06ffa5;
+  --color-player-3: #ffd60a;
+  
+  /* Typography */
+  --font-family-primary: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  --font-family-display: 'Georgia', serif;
+  
+  --font-size-xs: 0.75rem;    /* 12px */
+  --font-size-sm: 0.875rem;   /* 14px */
+  --font-size-base: 1rem;     /* 16px */
+  --font-size-lg: 1.125rem;   /* 18px */
+  --font-size-xl: 1.25rem;    /* 20px */
+  --font-size-2xl: 1.5rem;    /* 24px */
+  --font-size-3xl: 1.875rem;  /* 30px */
+  --font-size-4xl: 2.25rem;   /* 36px */
+  
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  
+  /* Spacing */
+  --spacing-xs: 0.25rem;   /* 4px */
+  --spacing-sm: 0.5rem;    /* 8px */
+  --spacing-md: 1rem;      /* 16px */
+  --spacing-lg: 1.5rem;    /* 24px */
+  --spacing-xl: 2rem;      /* 32px */
+  --spacing-2xl: 3rem;     /* 48px */
+  --spacing-3xl: 4rem;     /* 64px */
+  
+  /* Border Radius */
+  --radius-sm: 0.25rem;   /* 4px */
+  --radius-md: 0.5rem;    /* 8px */
+  --radius-lg: 0.75rem;   /* 12px */
+  --radius-xl: 1rem;      /* 16px */
+  --radius-full: 9999px;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.6);
+  
+  /* Transitions */
+  --transition-fast: 150ms ease-in-out;
+  --transition-base: 250ms ease-in-out;
+  --transition-slow: 350ms ease-in-out;
+  
+  /* Z-Index */
+  --z-base: 1;
+  --z-dropdown: 100;
+  --z-modal: 200;
+  --z-toast: 300;
+  --z-tooltip: 400;
+  
+  /* Layout */
+  --max-width-container: 1400px;
+  --header-height: 80px;
+}
+
+/* Additional Players */
+:root {
+  --color-player-4: #4CC9F0;
+  --color-player-5: #FF00FF;
+}
+
+:root.light-theme {
+  --color-player-1: #D80032; /* Darker Red */
+  --color-player-2: #00A676; /* Darker Green */
+  --color-player-3: #E0AA00; /* Darker Yellow/Gold */
+  --color-player-4: #0096C7; /* Darker Blue */
+  --color-player-5: #C000C0; /* Darker Purple */
+}
+
+:root.light-theme {
+  /* Surface Colors */
+  --color-bg-primary: #f0f2f5;
+  --color-bg-secondary: #ffffff;
+  --color-bg-tertiary: #e4e6eb;
+  
+  /* Text Colors */
+  --color-text-primary: #1c1e21;
+  --color-text-secondary: #65676b;
+  --color-text-disabled: #bcc0c4;
+  
+  /* Component Colors */
+  --color-surface: #ffffff;
+  --color-surface-hover: #f2f2f2;
+  --color-input-bg: #f0f2f5;
+  --color-border: #dfe1e5;
+  
+  /* Accents */
+  --color-primary: #595959; /* Grey for light mode */
+  --color-primary-light: #8c8c8c;
+  --color-primary-dark: #262626;
+  
+  /* Status Colors adjustment for light bg */
+  --color-success: #00b894;
+  --color-error: #d63031;
+  --color-warning: #fdcb6e;
+  
+  /* Shadows - stronger for light theme */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
